@@ -1504,7 +1504,8 @@
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "logoimg": ""
       },
       "data": [],
       "veri": {
@@ -1760,7 +1761,7 @@
       "name": "Değer Manifesto — vurgulu dev cümle + açıklama ızgarası",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -2906,7 +2907,7 @@
       "local": "body",
       "desing": {
         "img": "otogaleri-anahtar.webp",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Park Nokta",
@@ -3156,7 +3157,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-surface, #f6f7f9)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "Aylık abonelik veya yer ayırtma için formu doldurun; iki iş günü içinde dönüş yaparız. Bu demo sitede veri saklanmaz.",
+          "en": "Fill in the form for a monthly pass or a reservation; we reply within two business days. No data is stored on this demo site.",
+          "ar": "املأ النموذج لاشتراك شهري أو حجز مكان؛ نردّ خلال يومي عمل. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
         "btn1Url": "teklif-al",
         "btn2Url": "hizmetler",
         "number": "903420200112",
